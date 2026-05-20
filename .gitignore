@@ -1,0 +1,16 @@
+## Build
+bin/
+obj/
+
+## Configuração local
+**/appsettings.Development.json
+
+## Armazenamento de anexos
+**/Storage/*.pdf
+**/Storage/*.png
+**/Storage/*.jpg
+
+## IDE
+.vs/
+*.user
+*.slnx

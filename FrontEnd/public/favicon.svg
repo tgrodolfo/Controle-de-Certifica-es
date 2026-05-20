@@ -1,0 +1,73 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Documento -->
+  <path d="M80 40H320L432 152V440H80V40Z"
+        fill="#F8F4EC"
+        stroke="black"
+        stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- Dobra -->
+  <path d="M320 40V152H432"
+        fill="#D9D9D9"
+        stroke="black"
+        stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- Faixa lateral -->
+  <rect x="80" y="40" width="28" height="400" fill="#E7D4B5"/>
+
+  <!-- Linhas -->
+  <line x1="145" y1="100" x2="285" y2="100"
+        stroke="black"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <line x1="145" y1="170" x2="350" y2="170"
+        stroke="black"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <line x1="145" y1="240" x2="360" y2="240"
+        stroke="black"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <line x1="145" y1="310" x2="340" y2="310"
+        stroke="black"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <!-- Assinatura -->
+  <path d="M155 375
+           C175 350 185 345 195 362
+           C205 380 225 350 255 365"
+        stroke="black"
+        stroke-width="10"
+        stroke-linecap="round"
+        fill="none"/>
+
+  <!-- Fita integrada -->
+  <path d="
+      M345 390
+      L345 470
+      Q380 510 415 470
+      L415 390
+      Z"
+      fill="#FF1E3C"
+      stroke="black"
+      stroke-width="10"
+      stroke-linejoin="round"/>
+
+  <!-- Medalha -->
+  <circle cx="380" cy="340" r="72"
+          fill="#FFB300"
+          stroke="black"
+          stroke-width="12"/>
+
+  <circle cx="380" cy="340" r="46"
+          fill="#E09100"
+          stroke="black"
+          stroke-width="10"/>
+
+</svg>

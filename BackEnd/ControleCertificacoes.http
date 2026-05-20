@@ -1,0 +1,6 @@
+@ControleCertificacoes_HostAddress = http://localhost:5004
+
+GET {{ControleCertificacoes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
